@@ -2,7 +2,16 @@
 
 Independent AI Security Researcher 
 
-<img width="588" height="204" alt="image" src="https://github.com/user-attachments/assets/6d391006-eec8-4e44-b74e-e24e9d96342c" />
+## 1. Which encryption technologies are at risk?
+
+| Technology | Where it's used | risk |
+| --- | --- | --- |
+| RSA-2048 | Banking, certificates, secure communications | 🔴 Vulnerable |
+| RSA-4096 | Government and enterprise security | 🔴 Vulnerable |
+| ECC (Elliptic Curve Cryptography) | Bitcoin, Ethereum, messaging, HTTPS | 🔴 Vulnerable |
+| Diffie-Hellman | Secure key exchange and VPNs | 🔴 Vulnerable |
+| AES-256 | File encryption, banking, military systems | 🟢 Considered resistant |
+| SHA-256 | Bitcoin mining, data integrity | 🟢 Considered resistant |
 
 📫 How to reach me ... direct message
 
