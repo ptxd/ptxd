@@ -2,7 +2,7 @@
 
 Independent AI Security Researcher 
 
-## 1. Which encryption technologies are at risk?
+## Encryption technologies currently at risk?
 
 | Technology | Where it's used | Risk |
 | --- | --- | --- |
