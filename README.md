@@ -4,7 +4,7 @@ Independent AI Security Researcher
 
 ## 1. Which encryption technologies are at risk?
 
-| Technology | Where it's used | risk |
+| Technology | Where it's used | Risk |
 | --- | --- | --- |
 | RSA-2048 | Banking, certificates, secure communications | 🔴 Vulnerable |
 | RSA-4096 | Government and enterprise security | 🔴 Vulnerable |
