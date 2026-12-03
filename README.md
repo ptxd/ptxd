@@ -1,7 +1,3 @@
-👋 Hi, I’m @ptxd
-
-Independent AI Security Researcher 
-
 ## Encryption technologies currently at risk?
 
 | Technology | Where it's used | Risk |
