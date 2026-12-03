@@ -9,8 +9,6 @@
 | AES-256 | File encryption, banking, military systems | 🟢 Considered resistant |
 | SHA-256 | Bitcoin mining, data integrity | 🟢 Considered resistant |
 
-📫 How to reach me ... direct message
-
 <!---
 ptxd/ptxd is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
